@@ -1,0 +1,69 @@
+{
+  "DisplayName": "Search case Kikarsök",
+  "Tooltip": null,
+  "HelpLink": null,
+  "Color": null,
+  "OriginalIconFileName": null,
+  "Arguments": [
+    {
+      "Name": "in_URL",
+      "DisplayName": "in_URL",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": "https://novatest.sundsvall.se/nova/start",
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    },
+    {
+      "Name": "in_Ärendestatus",
+      "DisplayName": "in_Ärendestatus",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": null,
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    },
+    {
+      "Name": "in_Huvudhandläggare",
+      "DisplayName": "in_Huvudhandläggare",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": "oskar",
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    },
+    {
+      "Name": "out_ExtractDataTable",
+      "DisplayName": "out_ExtractDataTable",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": null,
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    },
+    {
+      "Name": "In_StartdateFrom",
+      "DisplayName": "In_StartdateFrom",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": "2021-11-01",
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    }
+  ]
+}

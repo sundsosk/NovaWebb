@@ -1,0 +1,283 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Change_Ärendeinformation" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="bl_ÄrendestatusCorrect" Type="OutArgument(x:Boolean)" />
+    <x:Property Name="in_Ärendestatus" Type="InArgument(x:String)" />
+  </x:Members>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>Change_Ärendeinformation_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.Semantic.Activities</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>Nova Webb Lib_Studio.Generated.TypedDataTable1</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>Nova Webb Lib_Studio.Generated.TypedDataTable4</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Change_Ärendeinformation" sap:VirtualizedContainerService.HintSize="898,3151" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Sequence sap:VirtualizedContainerService.HintSize="558,3128" sap2010:WorkflowViewState.IdRef="Sequence_2">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="524,175" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;Ändra ärendestatus till  &quot;+ in_Ärendestatus]" />
+      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Browser Chrome: Nova Webb" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="524,2870" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="9586de82-8d64-4105-a1b7-c516c505fbdd" Version="V2">
+        <uix:NApplicationCard.Body>
+          <ActivityAction x:TypeArguments="x:Object">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="522,2676" sap2010:WorkflowViewState.IdRef="Sequence_3">
+              <Sequence.Variables>
+                <Variable x:TypeArguments="x:String" Name="ÄrendestatusValue" />
+              </Sequence.Variables>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'BUTTON'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="488,270" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="9586de82-8d64-4105-a1b7-c516c505fbdd" Version="V5">
+                <uix:NClick.Target>
+                  <uix:TargetAnchorable BrowserURL="novatest.sundsvall.se/nova/vs/case/231807" DesignTimeRectangle="1601, 337, 40, 40" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='Ändra ärendeinformation' tag='BUTTON' /&gt;" Guid="5dc1a57e-bb0a-498b-b041-874ebd7cd04b" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*Nova Webb' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                </uix:NClick.Target>
+                <uix:NClick.VerifyOptions>
+                  <uix:VerifyExecutionOptions DisplayName="Verification target" Mode="Appears">
+                    <uix:VerifyExecutionOptions.Retry>
+                      <InArgument x:TypeArguments="x:Boolean" />
+                    </uix:VerifyExecutionOptions.Retry>
+                    <uix:VerifyExecutionOptions.Target>
+                      <uix:TargetAnchorable BrowserURL="novatest.sundsvall.se/nova/vs/case/231807" DesignTimeRectangle="8, 121, 1664, 0" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='DIV' innertext='Ändra ärendeinformation för *' /&gt;" Guid="2e00836d-e492-472d-9272-f50aeb5fa951" ScopeSelectorArgument="&lt;html app='chrome.exe' title='BYGG 2025-000974 - Visuell Styrning - Nova Webb' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:VerifyExecutionOptions.Target>
+                    <uix:VerifyExecutionOptions.Timeout>
+                      <InArgument x:TypeArguments="x:Double" />
+                    </uix:VerifyExecutionOptions.Timeout>
+                  </uix:VerifyExecutionOptions>
+                </uix:NClick.VerifyOptions>
+              </uix:NClick>
+              <ui:RetryScope LogRetriedExceptions="{x:Null}" RetriedExceptionsLogLevel="{x:Null}" ContinueOnError="False" DisplayName="Change value to pågående" sap:VirtualizedContainerService.HintSize="488,2342" sap2010:WorkflowViewState.IdRef="RetryScope_1" NumberOfRetries="3" RetryInterval="00:00:00.0050000">
+                <ui:RetryScope.ActivityBody>
+                  <ActivityAction>
+                    <Sequence DisplayName="Action" sap:VirtualizedContainerService.HintSize="486,2140" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DelayAfter="1" DisplayName="Type Into Ärendestatus" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,302" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="9586de82-8d64-4105-a1b7-c516c505fbdd" Text="[in_Ärendestatus]" Version="V5">
+                        <uix:NTypeInto.Target>
+                          <uix:TargetAnchorable BrowserURL="novatest.sundsvall.se/nova/vs/case/231807" DesignTimeRectangle="587, 514, 745, 40" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='combobox' tag='INPUT' aaname='Ärendestatus' /&gt;" Guid="317a825c-2b9a-456e-9def-a935226edab2" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*Nova Webb' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                        </uix:NTypeInto.Target>
+                        <uix:NTypeInto.VerifyOptions>
+                          <uix:VerifyExecutionTypeIntoOptions DisplayName="{x:Null}" ExpectedText="[in_Ärendestatus]" Mode="Appears">
+                            <uix:VerifyExecutionTypeIntoOptions.Retry>
+                              <InArgument x:TypeArguments="x:Boolean" />
+                            </uix:VerifyExecutionTypeIntoOptions.Retry>
+                            <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                              <InArgument x:TypeArguments="x:Double" />
+                            </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                          </uix:VerifyExecutionTypeIntoOptions>
+                        </uix:NTypeInto.VerifyOptions>
+                      </uix:NTypeInto>
+                      <ui:SendHotkey ClickBeforeTyping="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" EmptyField="{x:Null}" SendWindowMessages="{x:Null}" Activate="True" DisplayName="Send Hotkey Down" sap:VirtualizedContainerService.HintSize="452,171" sap2010:WorkflowViewState.IdRef="SendHotkey_1" Key="down" KeyModifiers="None" SpecialKey="True">
+                        <ui:SendHotkey.Target>
+                          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="8ec6c393-d456-4587-9013-2a9fefd8f5ca">
+                            <ui:Target.TimeoutMS>
+                              <InArgument x:TypeArguments="x:Int32" />
+                            </ui:Target.TimeoutMS>
+                            <ui:Target.WaitForReady>
+                              <InArgument x:TypeArguments="ui:WaitForReady" />
+                            </ui:Target.WaitForReady>
+                          </ui:Target>
+                        </ui:SendHotkey.Target>
+                      </ui:SendHotkey>
+                      <ui:SendHotkey ClickBeforeTyping="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" DelayMS="{x:Null}" EmptyField="{x:Null}" SendWindowMessages="{x:Null}" Activate="True" DisplayName="Send Hotkey Enter" sap:VirtualizedContainerService.HintSize="452,171" sap2010:WorkflowViewState.IdRef="SendHotkey_2" Key="enter" KeyModifiers="None" SpecialKey="True">
+                        <ui:SendHotkey.Target>
+                          <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="8ec6c393-d456-4587-9013-2a9fefd8f5ca">
+                            <ui:Target.TimeoutMS>
+                              <InArgument x:TypeArguments="x:Int32" />
+                            </ui:Target.TimeoutMS>
+                            <ui:Target.WaitForReady>
+                              <InArgument x:TypeArguments="ui:WaitForReady" />
+                            </ui:Target.WaitForReady>
+                          </ui:Target>
+                        </ui:SendHotkey.Target>
+                      </ui:SendHotkey>
+                      <uix:NGetText DisplayName="Get Text 'Ärendestatus'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,147" sap2010:WorkflowViewState.IdRef="NGetText_1" ScopeIdentifier="9586de82-8d64-4105-a1b7-c516c505fbdd" TextString="[ÄrendestatusValue]" Version="V5">
+                        <uix:NGetText.Target>
+                          <uix:TargetAnchorable BrowserURL="novatest.sundsvall.se/nova/vs/case/231807" DesignTimeRectangle="438, 514, 808, 40" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='DIV' innertext='Ärendestatus' /&gt;&lt;webctrl class='dropdown-input' tag='DIV' /&gt;" Guid="5d0e3ca0-2c5f-4af4-8b68-e606c9b8f1cf" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*Nova Webb' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                        </uix:NGetText.Target>
+                      </uix:NGetText>
+                      <If Condition="[ÄrendestatusValue=in_Ärendestatus]" DisplayName="Ärendestatus is Pågående" sap:VirtualizedContainerService.HintSize="452,1285" sap2010:WorkflowViewState.IdRef="If_1">
+                        <If.Then>
+                          <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,611" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <uix:NClick ActivateBefore="True" ClickType="Single" DelayAfter="1" DisplayName="Click 'OK'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,198" sap2010:WorkflowViewState.IdRef="NClick_2" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="9586de82-8d64-4105-a1b7-c516c505fbdd" Version="V5">
+                              <uix:NClick.Target>
+                                <uix:TargetAnchorable BrowserURL="novatest.sundsvall.se/nova/vs/case/231807" DesignTimeRectangle="1215, 784, 88, 40" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='OK' tag='BUTTON' /&gt;" Guid="8cf80b7b-7377-4c29-8b3d-5b799c34dca7" ScopeSelectorArgument="&lt;html app='chrome.exe' title='* - Nova Webb' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                              </uix:NClick.Target>
+                            </uix:NClick>
+                            <Assign DisplayName="Set Ärendestatus correct to True" sap:VirtualizedContainerService.HintSize="416,179" sap2010:WorkflowViewState.IdRef="Assign_2">
+                              <Assign.To>
+                                <OutArgument x:TypeArguments="x:Boolean">[bl_ÄrendestatusCorrect]</OutArgument>
+                              </Assign.To>
+                              <Assign.Value>
+                                <InArgument x:TypeArguments="x:Boolean">True</InArgument>
+                              </Assign.Value>
+                            </Assign>
+                            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,170" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info" Message="[&quot;Ärendestatus ändrat till &quot;+in_Ärendestatus]" />
+                          </Sequence>
+                        </If.Then>
+                        <If.Else>
+                          <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,540" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <Assign DisplayName="Set Ärendestatus correct to false" sap:VirtualizedContainerService.HintSize="416,179" sap2010:WorkflowViewState.IdRef="Assign_1">
+                              <Assign.To>
+                                <OutArgument x:TypeArguments="x:Boolean">[bl_ÄrendestatusCorrect]</OutArgument>
+                              </Assign.To>
+                              <Assign.Value>
+                                <InArgument x:TypeArguments="x:Boolean">False</InArgument>
+                              </Assign.Value>
+                            </Assign>
+                            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,179" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Warn" Message="[&quot;Ärendestatus = &quot; + ÄrendestatusValue +&quot; should be &quot;+in_Ärendestatus+&quot;, will retry total 3 times&quot;]" />
+                            <Throw DisplayName="Throw Ärendestatus not correct" Exception="[new Exception(&quot;Ärendestatus not correct&quot;)]" sap:VirtualizedContainerService.HintSize="416,118" sap2010:WorkflowViewState.IdRef="Throw_1" />
+                          </Sequence>
+                        </If.Else>
+                      </If>
+                    </Sequence>
+                  </ActivityAction>
+                </ui:RetryScope.ActivityBody>
+                <ui:RetryScope.Condition>
+                  <ActivityFunc x:TypeArguments="x:Boolean" />
+                </ui:RetryScope.Condition>
+              </ui:RetryScope>
+            </Sequence>
+          </ActivityAction>
+        </uix:NApplicationCard.Body>
+        <uix:NApplicationCard.OCREngine>
+          <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+            <ActivityFunc.Argument>
+              <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+            </ActivityFunc.Argument>
+          </ActivityFunc>
+        </uix:NApplicationCard.OCREngine>
+        <uix:NApplicationCard.TargetApp>
+          <uix:TargetApp Area="1610, 63, 1680, 1266" BrowserType="Chrome" IconBase64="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" Selector="&lt;html app='chrome.exe' title='*Nova Webb' /&gt;" Url="https://nova*sundsvall.se/nova/*" Version="V2">
+            <uix:TargetApp.Arguments>
+              <InArgument x:TypeArguments="x:String" />
+            </uix:TargetApp.Arguments>
+            <uix:TargetApp.WorkingDirectory>
+              <InArgument x:TypeArguments="x:String" />
+            </uix:TargetApp.WorkingDirectory>
+          </uix:TargetApp>
+        </uix:NApplicationCard.TargetApp>
+      </uix:NApplicationCard>
+    </Sequence>
+  </Sequence>
+</Activity>

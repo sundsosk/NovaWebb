@@ -1,0 +1,33 @@
+{
+  "DisplayName": "Get information from case",
+  "Tooltip": null,
+  "HelpLink": null,
+  "Color": null,
+  "OriginalIconFileName": null,
+  "Arguments": [
+    {
+      "Name": "out_DTHändelser",
+      "DisplayName": "out_DTHändelser",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": null,
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    },
+    {
+      "Name": "out_dt_infoFromCase",
+      "DisplayName": "out_dt_infoFromCase",
+      "Category": null,
+      "Tooltip": "Fastighet,Ärendestatus,start and end date, diarebeteckning,organisation,projntFaktid",
+      "Placeholder": null,
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    }
+  ]
+}

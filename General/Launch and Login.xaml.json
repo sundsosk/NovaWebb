@@ -1,0 +1,45 @@
+{
+  "DisplayName": "Launch and Login",
+  "Tooltip": null,
+  "HelpLink": null,
+  "Color": null,
+  "OriginalIconFileName": null,
+  "Arguments": [
+    {
+      "Name": "in_Url",
+      "DisplayName": "in_Url",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": "https://novatest.sundsvall.se/nova/start",
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    },
+    {
+      "Name": "in_Username",
+      "DisplayName": "in_Username",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": "sukmoskdah",
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    },
+    {
+      "Name": "in_password",
+      "DisplayName": "in_password",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": null,
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    }
+  ]
+}

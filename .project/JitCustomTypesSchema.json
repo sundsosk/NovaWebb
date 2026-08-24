@@ -1,0 +1,123 @@
+{
+  "exportedBy": null,
+  "bundleHash": null,
+  "version": "1.0.0.0",
+  "jitAssemblyCompilerCommands": [
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 1,
+        "idRef": "NExtractDataGeneric`1_1",
+        "hash": "NExtractDataGeneric`1_1|DataTable|yR3wN3KPi8RYNHkEMnQAMKNurY3hD7ljOcBglrn5OL8",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "Datum",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Handlingsnamn",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Typ",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Status",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Stämpling",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Händelserubrik",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Koppla",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Nova Webb Lib_Studio.Generated.TypedDataTable1",
+        "hash": "NExtractDataGeneric`1_1|DataTable|JOVTpC87UXGPI0LcX7zMvO8U4m50PbAUfI4m0zm8",
+        "assemblyName": "Nova Webb Lib_Studio.Generated.TypedDataTable1"
+      }
+    },
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 2,
+        "idRef": "NExtractDataGeneric`1_2",
+        "hash": "NExtractDataGeneric`1_2|DataTable|NeZgOKwepjITgf4I4g9xYch5jGpzzN1IlWHR8rn1UM",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "Datum",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Nova Webb Lib_Studio.Generated.TypedDataTable2",
+        "hash": "NExtractDataGeneric`1_2|DataTable|hITvppXhlrX9gcIUXjHm1wiL2sWmueKtALp1lB6O9es",
+        "assemblyName": "Nova Webb Lib_Studio.Generated.TypedDataTable2"
+      }
+    },
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 3,
+        "idRef": "NExtractDataGeneric`1_1",
+        "hash": "NExtractDataGeneric`1_1|DataTable|2YTeunrNiaXgfuJR3sfjJC8E9bc8NbHbuJgwjE",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "Händelse",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Datum",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Typ",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "Handläggare",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Nova Webb Lib_Studio.Generated.TypedDataTable3",
+        "hash": "NExtractDataGeneric`1_1|DataTable|HusyadaCbz37etqMHk34uiM1YQj68qjuY5h4IzY",
+        "assemblyName": "Nova Webb Lib_Studio.Generated.TypedDataTable3"
+      }
+    },
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 4,
+        "idRef": "NExtractDataGeneric`1_1",
+        "hash": "NExtractDataGeneric`1_1|DataTable|l24lawkT6CqVJ824FkOMu7iOs5ieOYqVe38hPi0Jabc",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "Handläggare",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Nova Webb Lib_Studio.Generated.TypedDataTable4",
+        "hash": "NExtractDataGeneric`1_1|DataTable|pwsIpAhBGXVNO98XO7BFNyDkrjy4lwz8PqTtkUfmNs",
+        "assemblyName": "Nova Webb Lib_Studio.Generated.TypedDataTable4"
+      }
+    }
+  ]
+}

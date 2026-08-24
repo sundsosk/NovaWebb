@@ -1,0 +1,333 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Launch" this:Launch.in_Url="https://novatest.sundsvall.se/nova/" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ss="clr-namespace:System.Security;assembly=System.Private.CoreLib" xmlns:this="clr-namespace:" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="in_Url" Type="InArgument(x:String)" />
+    <x:Property Name="in_Username" Type="InArgument(x:String)" />
+    <x:Property Name="in_password" Type="InArgument(ss:SecureString)" />
+  </x:Members>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap:VirtualizedContainerService.HintSize>596,2503</sap:VirtualizedContainerService.HintSize>
+  <sap2010:WorkflowViewState.IdRef>Launch_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.Activities.Runtime.Collections</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.ViewModels</AssemblyReference>
+      <AssemblyReference>Nova Webb Lib_Studio.Generated.TypedDataTable4</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence sap2010:Annotation.AnnotationText="Launches and logs in to system Nova Webb in Chrome. &#xA;&#xA;Pre Condition: URL and access to system.User needs to have correct ad-group to have access and added in Tekis Security.&#xA;Post Condition: Logged in to system. " DisplayName="Launch" sap:VirtualizedContainerService.HintSize="991,3005" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:Int32" Name="TimeoutVeryShort">
+        <Variable.Default>
+          <Literal x:TypeArguments="x:Int32" />
+        </Variable.Default>
+      </Variable>
+      <Variable x:TypeArguments="x:Int32" Name="TimeoutShort">
+        <Variable.Default>
+          <Literal x:TypeArguments="x:Int32" />
+        </Variable.Default>
+      </Variable>
+      <Variable x:TypeArguments="x:Int32" Name="TimeoutMedium">
+        <Variable.Default>
+          <Literal x:TypeArguments="x:Int32" />
+        </Variable.Default>
+      </Variable>
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <ui:MultipleAssign DisplayName="Private: Multiple Assign All Variables From Config" sap:VirtualizedContainerService.HintSize="524,211" sap2010:WorkflowViewState.IdRef="MultipleAssign_1">
+      <ui:MultipleAssign.AssignOperations>
+        <scg:List x:TypeArguments="ui:AssignOperation" Capacity="4">
+          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_1">
+            <ui:AssignOperation.To>
+              <OutArgument x:TypeArguments="x:Int32">[TimeoutVeryShort]</OutArgument>
+            </ui:AssignOperation.To>
+            <ui:AssignOperation.Value>
+              <InArgument x:TypeArguments="x:Int32">1000</InArgument>
+            </ui:AssignOperation.Value>
+          </ui:AssignOperation>
+          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_2">
+            <ui:AssignOperation.To>
+              <OutArgument x:TypeArguments="x:Int32">[TimeoutShort]</OutArgument>
+            </ui:AssignOperation.To>
+            <ui:AssignOperation.Value>
+              <InArgument x:TypeArguments="x:Int32">15000</InArgument>
+            </ui:AssignOperation.Value>
+          </ui:AssignOperation>
+          <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_3">
+            <ui:AssignOperation.To>
+              <OutArgument x:TypeArguments="x:Int32">[TimeoutMedium]</OutArgument>
+            </ui:AssignOperation.To>
+            <ui:AssignOperation.Value>
+              <InArgument x:TypeArguments="x:Int32">30000</InArgument>
+            </ui:AssignOperation.Value>
+          </ui:AssignOperation>
+        </scg:List>
+      </ui:MultipleAssign.AssignOperations>
+    </ui:MultipleAssign>
+    <ui:LogMessage DisplayName="Log Message Launching and logging" sap:VirtualizedContainerService.HintSize="524,175" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Launching and logging in to system Nova Webb.&quot;]" />
+    <TryCatch DisplayName="Start Chrome and login" sap:VirtualizedContainerService.HintSize="524,2519" sap2010:WorkflowViewState.IdRef="TryCatch_2">
+      <TryCatch.Try>
+        <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Browser Chrome: Active Directory - Nova Webb" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="522,1957" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" InteractionMode="DebuggerApi" OpenMode="[UiPath.UIAutomationNext.Enums.NAppOpenMode.Always]" ScopeGuid="ab9fdede-c058-490d-aa94-5cf703158374" Version="V2">
+          <uix:NApplicationCard.Body>
+            <ActivityAction x:TypeArguments="x:Object">
+              <ActivityAction.Argument>
+                <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+              </ActivityAction.Argument>
+              <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="520,1786" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <Sequence DisplayName="Log in to Nova Webb" sap:VirtualizedContainerService.HintSize="486,1722" sap2010:WorkflowViewState.IdRef="Sequence_2">
+                  <Sequence.Variables>
+                    <Variable x:TypeArguments="x:Boolean" Name="LoginComplete" />
+                  </Sequence.Variables>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <ui:MaximizeWindow Window="{x:Null}" DisplayName="Maximize Nova Window" sap:VirtualizedContainerService.HintSize="452,61" sap2010:WorkflowViewState.IdRef="MaximizeWindow_1" />
+                  <uix:NCheckState DisplayName="Check App State 'Logga in till ditt kont…'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="452,1020" sap2010:WorkflowViewState.IdRef="NCheckState_1" ScopeIdentifier="ab9fdede-c058-490d-aa94-5cf703158374" Timeout="15" Version="V5">
+                    <uix:NCheckState.IfExists>
+                      <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="450,636" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <ui:TypeInto AlterIfDisabled="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" SimulateType="{x:Null}" Activate="True" ClickBeforeTyping="True" DelayBefore="3000" DelayBetweenKeys="50" DisplayName="Type Into Användarnamn" EmptyField="True" sap:VirtualizedContainerService.HintSize="416,176" sap2010:WorkflowViewState.IdRef="TypeInto_1" Text="[in_Username]">
+                          <ui:TypeInto.Target>
+                            <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="e50bd68e-ef9b-40c2-bd29-7a93cbdbddd7" Selector="&lt;html app='chrome.exe' title='Active Directory - Nova Webb' /&gt;&lt;webctrl tag='INPUT' aaname='Användarnamn' /&gt;" WaitForReady="COMPLETE">
+                              <ui:Target.TimeoutMS>
+                                <InArgument x:TypeArguments="x:Int32" />
+                              </ui:Target.TimeoutMS>
+                            </ui:Target>
+                          </ui:TypeInto.Target>
+                        </ui:TypeInto>
+                        <ui:TypeSecureText AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayBetweenKeys="{x:Null}" SendWindowMessages="{x:Null}" Activate="True" ClickBeforeTyping="True" DelayMS="1500" DisplayName="Type Lösenord" EmptyField="True" sap:VirtualizedContainerService.HintSize="416,123" sap2010:WorkflowViewState.IdRef="TypeSecureText_1" SecureText="[in_password]" SimulateType="True">
+                          <ui:TypeSecureText.Target>
+                            <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="29edc6b6-f72b-4d86-a383-81c89aa21b4f" Selector="&lt;html app='chrome.exe' title='Active Directory - Nova Webb' /&gt;&lt;webctrl tag='INPUT' aaname='Lösenord' /&gt;" WaitForReady="COMPLETE">
+                              <ui:Target.TimeoutMS>
+                                <InArgument x:TypeArguments="x:Int32" />
+                              </ui:Target.TimeoutMS>
+                            </ui:Target>
+                          </ui:TypeSecureText.Target>
+                        </ui:TypeSecureText>
+                        <ui:Click AlterIfDisabled="{x:Null}" DelayBefore="{x:Null}" DelayMS="{x:Null}" SendWindowMessages="{x:Null}" ClickType="CLICK_SINGLE" DisplayName="Click 'SPAN'" sap:VirtualizedContainerService.HintSize="416,143" sap2010:WorkflowViewState.IdRef="Click_1" KeyModifiers="None" MouseButton="BTN_LEFT" SimulateClick="True">
+                          <ui:Click.CursorPosition>
+                            <ui:CursorPosition Position="Center">
+                              <ui:CursorPosition.OffsetX>
+                                <InArgument x:TypeArguments="x:Int32" />
+                              </ui:CursorPosition.OffsetX>
+                              <ui:CursorPosition.OffsetY>
+                                <InArgument x:TypeArguments="x:Int32" />
+                              </ui:CursorPosition.OffsetY>
+                            </ui:CursorPosition>
+                          </ui:Click.CursorPosition>
+                          <ui:Click.Target>
+                            <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="a1be0fc3-beb0-4451-9ebf-8b05e7af52ba" InformativeScreenshot="491cab7cb70738648bddd8dff28a3444" Selector="&lt;html app='chrome.exe' title='Active Directory - Nova Webb' /&gt;&lt;webctrl tag='SPAN' innertext='Fortsätt' /&gt;" TimeoutMS="[TimeoutShort]" WaitForReady="[WaitForReady.COMPLETE]" />
+                          </ui:Click.Target>
+                        </ui:Click>
+                        <ui:UiElementExists DisplayName="Element Exists 'IMG'" Exists="[LoginComplete]" sap:VirtualizedContainerService.HintSize="416,134" sap2010:WorkflowViewState.IdRef="UiElementExists_1">
+                          <ui:UiElementExists.Target>
+                            <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Id="3ea358f4-6e6e-4daa-b061-ba95bc61c266" InformativeScreenshot="6b140049b2596a8ac91d637cf2ebc477" Selector="&lt;wnd app='chrome.exe' title='*Nova Webb*' /&gt;&lt;ctrl name='Nova logo' /&gt;" TimeoutMS="[TimeoutMedium]" WaitForReady="[WaitForReady.COMPLETE]" />
+                          </ui:UiElementExists.Target>
+                        </ui:UiElementExists>
+                      </Sequence>
+                    </uix:NCheckState.IfExists>
+                    <uix:NCheckState.IfNotExists>
+                      <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="450,90" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                      </Sequence>
+                    </uix:NCheckState.IfNotExists>
+                    <uix:NCheckState.Target>
+                      <uix:TargetAnchorable BrowserURL="novatest.sundsvall.se/nova/adlogin" DesignTimeRectangle="0, 0, 1678, 1414" ElementVisibilityArgument="Interactive" Guid="44170614-ed55-4aa8-9446-81865cedb304" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*Nova Webb*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:NCheckState.Target>
+                  </uix:NCheckState>
+                  <If Condition="[LoginComplete]" DisplayName="If Login Completed" sap:VirtualizedContainerService.HintSize="452,550" sap2010:WorkflowViewState.IdRef="If_1">
+                    <If.Then>
+                      <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="450,234" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <ui:LogMessage DisplayName="Logged in to Nova Webb" sap:VirtualizedContainerService.HintSize="416,170" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[&quot;Logged in to Nova Webb&quot;]" />
+                      </Sequence>
+                    </If.Then>
+                    <If.Else>
+                      <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="450,182" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <Throw DisplayName="Problem to login to Nova Webb" Exception="[new Exception(&quot;Problem to login to Nova Webb&quot;)]" sap:VirtualizedContainerService.HintSize="416,118" sap2010:WorkflowViewState.IdRef="Throw_1" />
+                      </Sequence>
+                    </If.Else>
+                  </If>
+                </Sequence>
+              </Sequence>
+            </ActivityAction>
+          </uix:NApplicationCard.Body>
+          <uix:NApplicationCard.OCREngine>
+            <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+              <ActivityFunc.Argument>
+                <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+              </ActivityFunc.Argument>
+            </ActivityFunc>
+          </uix:NApplicationCard.OCREngine>
+          <uix:NApplicationCard.TargetApp>
+            <uix:TargetApp Area="1666, 0, 1678, 1414" BrowserType="Chrome" IconBase64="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" InformativeScreenshot="625a74c690477c4eb0e56e28f9adac25.jpg" Selector="&lt;html app='chrome.exe' title='*Nova Webb*' /&gt;" Url="[in_Url]" Version="V2">
+              <uix:TargetApp.Arguments>
+                <InArgument x:TypeArguments="x:String" />
+              </uix:TargetApp.Arguments>
+              <uix:TargetApp.WorkingDirectory>
+                <InArgument x:TypeArguments="x:String" />
+              </uix:TargetApp.WorkingDirectory>
+            </uix:TargetApp>
+          </uix:NApplicationCard.TargetApp>
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+        </uix:NApplicationCard>
+      </TryCatch.Try>
+      <TryCatch.Catches>
+        <Catch x:TypeArguments="s:Exception" sap2010:WorkflowViewState.IdRef="Catch`1_2">
+          <ActivityAction x:TypeArguments="s:Exception">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="s:Exception" Name="exception" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="522,287" sap2010:WorkflowViewState.IdRef="Sequence_9">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <ui:LogMessage DisplayName="Log Message Kunde inte logga in i Nova web" sap:VirtualizedContainerService.HintSize="488,175" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Error" Message="[&quot;Kunde inte logga in i Nova web Fel: &quot; +exception.Message]" />
+              <Rethrow sap:VirtualizedContainerService.HintSize="488,52" sap2010:WorkflowViewState.IdRef="Rethrow_1" />
+            </Sequence>
+          </ActivityAction>
+        </Catch>
+      </TryCatch.Catches>
+      <TryCatch.Finally>
+        <Sequence DisplayName="Finally" sap:VirtualizedContainerService.HintSize="522,90" sap2010:WorkflowViewState.IdRef="Sequence_10">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+        </Sequence>
+      </TryCatch.Finally>
+    </TryCatch>
+  </Sequence>
+</Activity>

@@ -1,0 +1,110 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="test" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="test_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="test" sap:VirtualizedContainerService.HintSize="1117,893.6566666666666" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Browser Chrome: Start - Nova Webb" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="452,447" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" IsDisplayNameAuto="True" ScopeGuid="f5b70a8b-3c70-4f3d-af8b-741d0cc8d6f1" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,253" sap2010:WorkflowViewState.IdRef="Sequence_2">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'IMG'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,189" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="f5b70a8b-3c70-4f3d-af8b-741d0cc8d6f1" Version="V5">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="novatest.sundsvall.se/nova/start" DesignTimeRectangle="78, 143, 259, 68" ElementType="Icon" ElementVisibilityArgument="Interactive" Guid="62f419c3-4d0a-4140-8560-115b3f68530f" ImageBase64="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" InformativeScreenshot="d24d2f638a36d6e42563b8379e368b87.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Start - Nova Webb' /&gt;" SearchSteps="Image" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.OCREngine>
+        <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+          </ActivityFunc.Argument>
+        </ActivityFunc>
+      </uix:NApplicationCard.OCREngine>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="2552, -8, 2576, 1416" BrowserType="Chrome" IconBase64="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" Selector="&lt;html app='chrome.exe' title='Start - Nova Webb' /&gt;" Url="https://novatest.sundsvall.se/nova/start" Version="V2" />
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>

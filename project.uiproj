@@ -1,0 +1,6 @@
+{
+  "Name": "Nova Webb Lib",
+  "ProjectType": "Library",
+  "Description": "Blank Library (Windows)",
+  "MainFile": "NewActivity.xaml"
+}

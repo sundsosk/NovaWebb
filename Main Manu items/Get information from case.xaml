@@ -1,0 +1,300 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Get_information_from_case" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd2="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:sd3="clr-namespace:System.Data;assembly=Nova Webb Lib_Studio.Generated.TypedDataTable3" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="out_DTHändelser" Type="OutArgument(sd:DataTable)" />
+    <x:Property sap2010:Annotation.AnnotationText="Fastighet,Ärendestatus,start and end date, diarebeteckning,organisation,projntFaktid" Name="out_dt_infoFromCase" Type="OutArgument(sd:DataTable)" />
+  </x:Members>
+  <VisualBasic.Settings>
+    <x:Null />
+  </VisualBasic.Settings>
+  <sap2010:WorkflowViewState.IdRef>Get_information_from_case_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Collections.Immutable</AssemblyReference>
+      <AssemblyReference>System.Linq.Parallel</AssemblyReference>
+      <AssemblyReference>System.Linq.Queryable</AssemblyReference>
+      <AssemblyReference>Nova Webb Lib_Studio.Generated.TypedDataTable1</AssemblyReference>
+      <AssemblyReference>Nova Webb Lib_Studio.Generated.TypedDataTable2</AssemblyReference>
+      <AssemblyReference>Nova Webb Lib_Studio.Generated.TypedDataTable3</AssemblyReference>
+      <AssemblyReference>Nova Webb Lib_Studio.Generated.TypedDataTable4</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Get_information_from_case" sap:VirtualizedContainerService.HintSize="1026,2768" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Sequence DisplayName="Get information from case" sap:VirtualizedContainerService.HintSize="583,2745" sap2010:WorkflowViewState.IdRef="Sequence_2">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Browser Chrome: Nova Webb" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="549,2662" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="7be32cb7-7eff-4f71-b2b7-9ed937a25dc3" Version="V2">
+        <uix:NApplicationCard.Body>
+          <ActivityAction x:TypeArguments="x:Object">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="547,2468" sap2010:WorkflowViewState.IdRef="Sequence_3">
+              <Sequence.Variables>
+                <Variable x:TypeArguments="sd:DataTable" Default="[New System.Data.DataTable]" Name="ExtractDataTable" />
+              </Sequence.Variables>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <uix:NGetText DisplayName="Get Text 'Ärendeinformation'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="513,147" sap2010:WorkflowViewState.IdRef="NGetText_1" ScopeIdentifier="7be32cb7-7eff-4f71-b2b7-9ed937a25dc3" Version="V5">
+                <uix:NGetText.Target>
+                  <uix:TargetAnchorable BrowserURL="novatest.sundsvall.se/nova/vs/case/231807" DesignTimeRectangle="68, 212, 1569, 48" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='tabpanel_general' /&gt;" Guid="43ce53a6-5477-4ea4-bf9a-77786dc068f2" InformativeScreenshot="99f96e0b82d9eae7c69e48365416d555.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='BYGG 2025-000974 - Visuell Styrning - Nova Webb' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                </uix:NGetText.Target>
+              </uix:NGetText>
+              <uix:NExtractData AppendResults="False" ContinueOnError="True" DataTable="[ExtractDataTable]" DisplayName="Extract Table Data Ärendeinformation" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='Value'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract&gt;&lt;column exact='1' name='Column0' attr='fulltext'&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;/column&gt;&lt;/extract&gt;" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="513,147" sap2010:WorkflowViewState.IdRef="NExtractData_1" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="7be32cb7-7eff-4f71-b2b7-9ed937a25dc3" Version="V5">
+                <uix:NExtractData.Target>
+                  <uix:TargetAnchorable BrowserURL="https://novatest.sundsvall.se/nova/vs/case/231807" DesignTimeRectangle="76, 389, 1569, 204" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='mb-2' parentid='tabpanel_general' tag='DIV' /&gt;" Guid="fb33c75f-2c4a-4efb-81b9-7304c2e6dcd4" ScopeSelectorArgument="&lt;html app='chrome.exe' title='BYGG 2025-000974 - Visuell Styrning - Nova Webb' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                </uix:NExtractData.Target>
+              </uix:NExtractData>
+              <Sequence DisplayName="Build DT" sap:VirtualizedContainerService.HintSize="513,2110" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                <Sequence.Variables>
+                  <Variable x:TypeArguments="x:String" Name="fastighet" />
+                  <Variable x:TypeArguments="x:String" Name="arendestatus" />
+                  <Variable x:TypeArguments="x:String" Name="startDateEndDate" />
+                  <Variable x:TypeArguments="x:String" Name="diarebeteckning" />
+                  <Variable x:TypeArguments="x:String" Name="organisation" />
+                  <Variable x:TypeArguments="x:String" Name="projnrFaktid" />
+                  <Variable x:TypeArguments="x:String" Name="ÄrendeGrupp" />
+                  <Variable x:TypeArguments="x:String" Name="ÄrendeTyp" />
+                </Sequence.Variables>
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <Assign DisplayName="Assign info from case" sap:VirtualizedContainerService.HintSize="479,179" sap2010:WorkflowViewState.IdRef="Assign_1">
+                  <Assign.To>
+                    <OutArgument x:TypeArguments="sd:DataTable">[out_dt_infoFromCase]</OutArgument>
+                  </Assign.To>
+                  <Assign.Value>
+                    <InArgument x:TypeArguments="sd:DataTable">[New DataTable]</InArgument>
+                  </Assign.Value>
+                </Assign>
+                <ui:BuildDataTable DataTable="[out_dt_infoFromCase]" DisplayName="Build infoFromCase Data Table" sap:VirtualizedContainerService.HintSize="479,96" sap2010:WorkflowViewState.IdRef="BuildDataTable_1" TableInfo="&lt;NewDataSet&gt;&#xD;&#xA;  &lt;xs:schema id=&quot;NewDataSet&quot; xmlns=&quot;&quot; xmlns:xs=&quot;http://www.w3.org/2001/XMLSchema&quot; xmlns:msdata=&quot;urn:schemas-microsoft-com:xml-msdata&quot;&gt;&#xD;&#xA;    &lt;xs:element name=&quot;NewDataSet&quot; msdata:IsDataSet=&quot;true&quot; msdata:MainDataTable=&quot;TableName&quot; msdata:UseCurrentLocale=&quot;true&quot;&gt;&#xD;&#xA;      &lt;xs:complexType&gt;&#xD;&#xA;        &lt;xs:choice minOccurs=&quot;0&quot; maxOccurs=&quot;unbounded&quot;&gt;&#xD;&#xA;          &lt;xs:element name=&quot;TableName&quot;&gt;&#xD;&#xA;            &lt;xs:complexType&gt;&#xD;&#xA;              &lt;xs:sequence&gt;&#xD;&#xA;                &lt;xs:element name=&quot;Fastighet&quot; msdata:Caption=&quot;&quot; minOccurs=&quot;0&quot;&gt;&#xD;&#xA;                  &lt;xs:simpleType&gt;&#xD;&#xA;                    &lt;xs:restriction base=&quot;xs:string&quot;&gt;&#xD;&#xA;                      &lt;xs:maxLength value=&quot;100&quot; /&gt;&#xD;&#xA;                    &lt;/xs:restriction&gt;&#xD;&#xA;                  &lt;/xs:simpleType&gt;&#xD;&#xA;                &lt;/xs:element&gt;&#xD;&#xA;                &lt;xs:element name=&quot;Ärendestatus&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xD;&#xA;                &lt;xs:element name=&quot;startDateEndDate&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xD;&#xA;                &lt;xs:element name=&quot;Diarebeteckning&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xD;&#xA;                &lt;xs:element name=&quot;Organisation&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xD;&#xA;                &lt;xs:element name=&quot;ÄrendeGrupp&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xD;&#xA;                &lt;xs:element name=&quot;ÄrendeTyp&quot; msdata:Caption=&quot;&quot; type=&quot;xs:string&quot; minOccurs=&quot;0&quot; /&gt;&#xD;&#xA;              &lt;/xs:sequence&gt;&#xD;&#xA;            &lt;/xs:complexType&gt;&#xD;&#xA;          &lt;/xs:element&gt;&#xD;&#xA;        &lt;/xs:choice&gt;&#xD;&#xA;      &lt;/xs:complexType&gt;&#xD;&#xA;    &lt;/xs:element&gt;&#xD;&#xA;  &lt;/xs:schema&gt;&#xD;&#xA;&lt;/NewDataSet&gt;" />
+                <ui:MultipleAssign DisplayName="Assign values from ExtractDT" sap:VirtualizedContainerService.HintSize="479,277" sap2010:WorkflowViewState.IdRef="MultipleAssign_1">
+                  <ui:MultipleAssign.AssignOperations>
+                    <scg:List x:TypeArguments="ui:AssignOperation" Capacity="8">
+                      <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_1">
+                        <ui:AssignOperation.To>
+                          <OutArgument x:TypeArguments="x:String">[fastighet]</OutArgument>
+                        </ui:AssignOperation.To>
+                        <ui:AssignOperation.Value>
+                          <InArgument x:TypeArguments="x:String">[ExtractDataTable(0)(0).Tostring]</InArgument>
+                        </ui:AssignOperation.Value>
+                      </ui:AssignOperation>
+                      <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_2">
+                        <ui:AssignOperation.To>
+                          <OutArgument x:TypeArguments="x:String">[arendestatus]</OutArgument>
+                        </ui:AssignOperation.To>
+                        <ui:AssignOperation.Value>
+                          <InArgument x:TypeArguments="x:String">[ExtractDataTable(1)(0).Tostring]</InArgument>
+                        </ui:AssignOperation.Value>
+                      </ui:AssignOperation>
+                      <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_3">
+                        <ui:AssignOperation.To>
+                          <OutArgument x:TypeArguments="x:String">[startDateEndDate]</OutArgument>
+                        </ui:AssignOperation.To>
+                        <ui:AssignOperation.Value>
+                          <InArgument x:TypeArguments="x:String">[ExtractDataTable(2)(0).Tostring]</InArgument>
+                        </ui:AssignOperation.Value>
+                      </ui:AssignOperation>
+                      <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_4">
+                        <ui:AssignOperation.To>
+                          <OutArgument x:TypeArguments="x:String">[diarebeteckning]</OutArgument>
+                        </ui:AssignOperation.To>
+                        <ui:AssignOperation.Value>
+                          <InArgument x:TypeArguments="x:String">[ExtractDataTable(3)(0).Tostring]</InArgument>
+                        </ui:AssignOperation.Value>
+                      </ui:AssignOperation>
+                      <ui:AssignOperation sap2010:WorkflowViewState.IdRef="AssignOperation_5">
+                        <ui:AssignOperation.To>
+                          <OutArgument x:TypeArguments="x:String">[organisation]</OutArgument>
+                        </ui:AssignOperation.To>
+                        <ui:AssignOperation.Value>
+                          <InArgument x:TypeArguments="x:String">[ExtractDataTable(4)(0).Tostring]</InArgument>
+                        </ui:AssignOperation.Value>
+                      </ui:AssignOperation>
+                    </scg:List>
+                  </ui:MultipleAssign.AssignOperations>
+                </ui:MultipleAssign>
+                <Sequence DisplayName="Get Values from Diariebeteckning" sap:VirtualizedContainerService.HintSize="479,925" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'BUTTON'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,270" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="7be32cb7-7eff-4f71-b2b7-9ed937a25dc3" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="novatest.sundsvall.se/nova/vs/case/231977" DesignTimeRectangle="2094, 315, 36, 36" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='Ändra ärendeinformation' tag='BUTTON' /&gt;" Guid="8d0cc8a1-662e-4697-bcf4-2abdcc958ccb" InformativeScreenshot="6b642b03f85048566107b27cb9922a19.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='BYGG 2026-000033 - Visuell Styrning - Nova Webb' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:NClick.Target>
+                    <uix:NClick.VerifyOptions>
+                      <uix:VerifyExecutionOptions DisplayName="Verification target" Mode="Appears" Retry="False">
+                        <uix:VerifyExecutionOptions.Target>
+                          <uix:TargetAnchorable BrowserURL="novatest.sundsvall.se/nova/vs/case/231977" DesignTimeRectangle="585, 150, 954, 26" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='modal-title' tag='H4' /&gt;" Guid="46233cba-4858-4619-aa44-7662d51f7b65" InformativeScreenshot="49d80377e6992a95e1156e518e79ef80.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='BYGG 2026-000033 - Visuell Styrning - Nova Webb' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                        </uix:VerifyExecutionOptions.Target>
+                        <uix:VerifyExecutionOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionOptions.Timeout>
+                      </uix:VerifyExecutionOptions>
+                    </uix:NClick.VerifyOptions>
+                  </uix:NClick>
+                  <uix:NGetText DelayBefore="1" DisplayName="Get Text ÄrendeGrupp" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,147" sap2010:WorkflowViewState.IdRef="NGetText_2" ScopeIdentifier="7be32cb7-7eff-4f71-b2b7-9ed937a25dc3" TextString="[ÄrendeGrupp]" Version="V5">
+                    <uix:NGetText.Target>
+                      <uix:TargetAnchorable BrowserURL="novatest.sundsvall.se/nova/vs/case/231977" DesignTimeRectangle="856, 258, 193, 36" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='combobox' tag='INPUT' placeholder='Välj ärendegrupp*' /&gt;" Guid="ec5fa364-1f79-4781-b66c-72b92d6e7af0" InformativeScreenshot="674ad1c687c72f9e749f20056609f7e4.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*Nova Webb' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="[UiPath.UIAutomationNext.Enums.NWaitForReady.Complete]" />
+                    </uix:NGetText.Target>
+                  </uix:NGetText>
+                  <uix:NGetText DisplayName="Get Text Ärendetyp" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,147" sap2010:WorkflowViewState.IdRef="NGetText_3" ScopeIdentifier="7be32cb7-7eff-4f71-b2b7-9ed937a25dc3" TextString="[ÄrendeTyp]" Version="V5">
+                    <uix:NGetText.Target>
+                      <uix:TargetAnchorable BrowserURL="novatest.sundsvall.se/nova/vs/case/231977" DesignTimeRectangle="1105, 258, 194, 36" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='combobox' tag='INPUT' placeholder='Välj ärendetyp*' /&gt;" Guid="ec5fa364-1f79-4781-b66c-72b92d6e7af0" InformativeScreenshot="23a4b8cfb740b9b032d38dac05f5ecc5.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*Nova Webb' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:NGetText.Target>
+                  </uix:NGetText>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Avbryt'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,261" sap2010:WorkflowViewState.IdRef="NClick_2" InteractionMode="Simulate" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="7be32cb7-7eff-4f71-b2b7-9ed937a25dc3" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="novatest.sundsvall.se/nova/vs/case/231977" DesignTimeRectangle="1394, 717, 101, 36" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Avbryt' tag='BUTTON' /&gt;" Guid="d1d6aed8-4c14-4b15-a7c8-52e962d60c57" InformativeScreenshot="b08af7125f6a50fa7a77ad1f161ca230.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*Nova Webb' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:NClick.Target>
+                    <uix:NClick.VerifyOptions>
+                      <uix:VerifyExecutionOptions DisplayName="Verification target" Mode="Disappears">
+                        <uix:VerifyExecutionOptions.Target>
+                          <uix:TargetAnchorable BrowserURL="novatest.sundsvall.se/nova/vs/case/231977" DesignTimeRectangle="585, 150, 954, 26" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='modal-title' tag='H4' innertext='Ändra ärendeinformation för *' /&gt;" Guid="b53b69ba-6015-4a67-ac9e-0e9d96479a2b" InformativeScreenshot="49d80377e6992a95e1156e518e79ef80.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*Nova Webb' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                        </uix:VerifyExecutionOptions.Target>
+                        <uix:VerifyExecutionOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionOptions.Timeout>
+                      </uix:VerifyExecutionOptions>
+                    </uix:NClick.VerifyOptions>
+                  </uix:NClick>
+                </Sequence>
+                <ui:AddDataRow DataRow="{x:Null}" ArrayRow="[{fastighet, arendestatus, startDateEndDate, diarebeteckning, organisation, ÄrendeGrupp,ÄrendeTyp}]" DataTable="[out_dt_infoFromCase]" DisplayName="Add Data Row to infoFromCase" sap:VirtualizedContainerService.HintSize="479,225" sap2010:WorkflowViewState.IdRef="AddDataRow_3" />
+                <uix:NExtractDataGeneric x:TypeArguments="sd3:DataTable3" ContinueOnError="True" DisplayName="Extract Table Data 'HändelseDatumTypHandläg…'" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column1' Name='Händelse'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column2' Name='Datum'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column3' Name='Typ'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column4' Name='Handläggare'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract&gt;&lt;row exact='1'&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' /&gt;&lt;/row&gt;&lt;column exact='1' name='Column1' attr='fulltext'&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='div' idx='3' /&gt;&lt;/column&gt;&lt;column exact='1' name='Column2' attr='fulltext'&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='div' idx='4' /&gt;&lt;/column&gt;&lt;column exact='1' name='Column3' attr='fulltext'&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='div' idx='5' /&gt;&lt;/column&gt;&lt;column exact='1' name='Column4' attr='fulltext'&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='div' idx='6' /&gt;&lt;/column&gt;&lt;/extract&gt;" ExtractedData="[out_DTHändelser]" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="479,147" sap2010:WorkflowViewState.IdRef="NExtractDataGeneric`1_1" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="7be32cb7-7eff-4f71-b2b7-9ed937a25dc3" Version="V5">
+                  <uix:NExtractDataGeneric.Target>
+                    <uix:TargetAnchorable BrowserURL="https://novatest.sundsvall.se/nova/vs/case/231977" DesignTimeRectangle="76, 912, 1600, 209" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='mb-2' parentid='tabpanel_occurrences' tag='DIV' /&gt;" Guid="f12c345a-ccf0-4827-9836-fef9b74f5846" InformativeScreenshot="e7a7580c676aa24108cc883c38355179.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='BYGG 2026-000033 - Visuell Styrning - Nova Webb' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                  </uix:NExtractDataGeneric.Target>
+                </uix:NExtractDataGeneric>
+                <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="479,170" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Information from case gathered&quot;]" />
+              </Sequence>
+            </Sequence>
+          </ActivityAction>
+        </uix:NApplicationCard.Body>
+        <uix:NApplicationCard.OCREngine>
+          <ActivityFunc x:TypeArguments="sd1:Image, scg:IEnumerable(scg:KeyValuePair(sd2:Rectangle, x:String))">
+            <ActivityFunc.Argument>
+              <DelegateInArgument x:TypeArguments="sd1:Image" Name="Image" />
+            </ActivityFunc.Argument>
+          </ActivityFunc>
+        </uix:NApplicationCard.OCREngine>
+        <uix:NApplicationCard.TargetApp>
+          <uix:TargetApp Area="1790, 31, 1498, 1368" BrowserType="Chrome" IconBase64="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" InformativeScreenshot="e9eb78067098003f22494befa150a6ea.jpg" Selector="&lt;html app='chrome.exe' title='*Nova Webb' /&gt;" Url="https://nova*.sundsvall.se/nova/*" Version="V2">
+            <uix:TargetApp.Arguments>
+              <InArgument x:TypeArguments="x:String" />
+            </uix:TargetApp.Arguments>
+            <uix:TargetApp.WorkingDirectory>
+              <InArgument x:TypeArguments="x:String" />
+            </uix:TargetApp.WorkingDirectory>
+          </uix:TargetApp>
+        </uix:NApplicationCard.TargetApp>
+      </uix:NApplicationCard>
+    </Sequence>
+  </Sequence>
+</Activity>

@@ -1,0 +1,21 @@
+{
+  "DisplayName": "Open Case from Case List",
+  "Tooltip": null,
+  "HelpLink": null,
+  "Color": null,
+  "OriginalIconFileName": null,
+  "Arguments": [
+    {
+      "Name": "in_DNr",
+      "DisplayName": "in_DNr",
+      "Category": null,
+      "Tooltip": null,
+      "Placeholder": "BYGG 2025-000294",
+      "Widget": null,
+      "IsRequired": false,
+      "IsPrincipal": true,
+      "ArgumentType": 0,
+      "DataSourceItems": null
+    }
+  ]
+}
