@@ -107,7 +107,7 @@
       <AssemblyReference>Nova Webb Lib_Studio.Generated.TypedDataTable4</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="Change_Ärendeinformation" sap:VirtualizedContainerService.HintSize="898,3151" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="Change_Ärendeinformation" sap:VirtualizedContainerService.HintSize="1868,3151" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -120,7 +120,7 @@
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
       <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="524,175" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[&quot;Ändra ärendestatus till  &quot;+ in_Ärendestatus]" />
-      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Browser Chrome: Nova Webb" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="524,2870" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="9586de82-8d64-4105-a1b7-c516c505fbdd" Version="V2">
+      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Browser Chrome: Nova Webb" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="524,2870" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="Simulate" ScopeGuid="9586de82-8d64-4105-a1b7-c516c505fbdd" Version="V2">
         <uix:NApplicationCard.Body>
           <ActivityAction x:TypeArguments="x:Object">
             <ActivityAction.Argument>
@@ -162,7 +162,7 @@
                           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                         </scg:Dictionary>
                       </sap:WorkflowViewStateService.ViewState>
-                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DelayAfter="1" DisplayName="Type Into Ärendestatus" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,302" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="9586de82-8d64-4105-a1b7-c516c505fbdd" Text="[in_Ärendestatus]" Version="V5">
+                      <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" ClipboardMode="Never" DelayAfter="1" DisplayName="Type Into Ärendestatus" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,302" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="HardwareEvents" ScopeIdentifier="9586de82-8d64-4105-a1b7-c516c505fbdd" Text="[in_Ärendestatus]" Version="V5">
                         <uix:NTypeInto.Target>
                           <uix:TargetAnchorable BrowserURL="novatest.sundsvall.se/nova/vs/case/231807" DesignTimeRectangle="587, 514, 745, 40" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='combobox' tag='INPUT' aaname='Ärendestatus' /&gt;" Guid="317a825c-2b9a-456e-9def-a935226edab2" ScopeSelectorArgument="&lt;html app='chrome.exe' title='*Nova Webb' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
                         </uix:NTypeInto.Target>

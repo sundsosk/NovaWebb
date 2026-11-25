@@ -99,7 +99,7 @@
       <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="Ärendeinformation_Change_huvudhandläggare" sap:VirtualizedContainerService.HintSize="1026,2586" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="Ärendeinformation_Change_huvudhandläggare" sap:VirtualizedContainerService.HintSize="1868,2586" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -111,7 +111,7 @@
           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
-      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Browser Chrome: *Nova Webb" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="560,2480" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" IsDisplayNameAuto="True" ScopeGuid="81f50d20-caa6-4593-8ebe-d2e4d9a38c24" Version="V2">
+      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Browser Chrome: *Nova Webb" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="560,2480" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="Simulate" IsDisplayNameAuto="True" ScopeGuid="81f50d20-caa6-4593-8ebe-d2e4d9a38c24" Version="V2">
         <uix:NApplicationCard.Body>
           <ActivityAction x:TypeArguments="x:Object">
             <ActivityAction.Argument>
